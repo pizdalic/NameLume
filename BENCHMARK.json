@@ -1,0 +1,35 @@
+{
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "visible_cpus": 9,
+  "trials": 5,
+  "cases": {
+    "snowy_7_black_exhaustive": {
+      "checked": 2028,
+      "found": 106,
+      "status": "done",
+      "median_ms": 0.78,
+      "median_slots_per_sec": 2591766
+    },
+    "mask_llldd_three_colors": {
+      "checked": 3156,
+      "found": 500,
+      "status": "limit",
+      "median_ms": 1.39,
+      "median_slots_per_sec": 2269315
+    },
+    "default_random_50": {
+      "checked": 51,
+      "found": 50,
+      "status": "limit",
+      "median_ms": 1.6,
+      "median_slots_per_sec": 31832
+    }
+  },
+  "parallel_2_workers": {
+    "jobs": 8,
+    "checked": 75916,
+    "found": 4000,
+    "wall_ms": 21.0
+  }
+}
